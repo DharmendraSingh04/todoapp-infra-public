@@ -23,7 +23,7 @@ module "resource_group1" {
   resource_group_location = "centralindia"
 }
 
-# This RG canada need to add
+# This RG canada added as part of JIRA-102 Ticket for Project TodoApp
 
 module "resource_group1" {
   source                  = "../modules/azurerm_resource_group"
